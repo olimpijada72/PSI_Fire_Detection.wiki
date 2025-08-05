@@ -1,8 +1,6 @@
-[Kanban board link](https://trello.com/b/xgCtfeZ7/psifiredetection)
-
 **Steps** 
 - Build Foundation Model (object detection model, at least binary classifier)
-- Try on different datasets
+- How could we integrate synthetic data 
 - Multispectral Enhancement (Add multispectral capabilities)
 - Satellite Integration (Scale to satellite imagery)
 - Integrate with meteorological data
