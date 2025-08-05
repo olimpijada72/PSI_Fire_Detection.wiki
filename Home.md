@@ -1,11 +1,13 @@
-**Steps** 
-- Build Foundation Model (object detection model, at least binary classifier)
-- How could we integrate synthetic data 
-- Multispectral Enhancement (Add multispectral capabilities)
-- Satellite Integration (Scale to satellite imagery)
-- Integrate with meteorological data
+### Research Question
+- Use data from FireMan-UAV-RGBT that is recorded in Finland and FLAME 2 which is from Arizona
+- Train 1 network with FireMan and the other with FLAME
+- For each network, do forward pass for both datasets and record last embedding vector and classification 
+- Check if there is a difference between embeddings and if there is a difference in performance 
+- H0: There is NO difference in performance and embedding results between datasets 
+- H1: There IS a difference in performance and embedding results between datasets 
+- In essence, we want to see how these models generalize across different geographies. That information is needed in order to know whether we can use those models on the region of Serbia, or do we need to train the models on local images. 
 
-### Possible Research Questions
+#### Other possible research questions
 - How could synthethic data be leveraged to improve fire detection?
 - How can multimodal fusion of RGB, thermal/IR, LiDAR, and multispectral imagery improve early fire detection, especially in visually complex environments
 - Can a model trained on UAV data (FireMan-UAV-RGBT, FLAME 2) generalize to satellite data for early-stage detection, and vice versa
@@ -46,3 +48,25 @@
 - [Wildfire detection YOLO](https://github.com/AlimTleuliyev/wildfire-detection)
 - [FLAME2 code implementation](https://ieeexplore.ieee.org/document/9953997/algorithms?tabFilter=code#algorithms)
 
+
+### Product Life Steps
+- Build Foundation Model (object detection model, at least binary classifier)
+- Check if it works across geographies
+- How could we integrate synthetic data 
+- Multispectral Enhancement (Add multispectral capabilities)
+- Satellite Integration (Scale to satellite imagery)
+- Integrate with meteorological data
+
+
+### Final Product Vision
+- Early warning system that would use satellite images to identify regions with exceptional dryness and heat, and that would be integrated with meterological data. So if for example, if region A has very high dryness/heat, and there is a lot of wind and no rain, that would set off an alarm
+- High-fidelity RBG and Thermal cameras are installed in key locations to constantly monitor threats
+- That would inform local and regional authorities on where to divert resources
+- One of those resources are drones with RGB and thermal cameras. They could scan an area in a systematic way and precisely identify the locations and the scope of the fires
+
+
+### Project pitch for research funding and investment 
+- Serbia does not have any early warning wildfire system
+- The return on such an investment would be very good
+- Research is lacking in terms of evaluting model generelazation on different geographies
+- Funds are needed for high performance model training, developing prototype product and collaborating with experts in the field of forestry, meteoralgy and on-the-ground firefighters
