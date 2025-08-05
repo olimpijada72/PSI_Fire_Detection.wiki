@@ -12,20 +12,28 @@
   - YOLO‑format bounding boxes
   - Object detection, multimodal fusion
 
+- [D-Fire](https://github.com/gaiasd/DFireDataset?tab=readme-ov-file)
+  - RGB still images
+  - 21 500 images
+  - YOLO bounding-boxes 
+  - Object detection (fire/smoke)
+
 - [FLAME 2](https://ieee-dataport.org/open-access/flame-2-fire-detection-and-modeling-aerial-multi-spectral-image-dataset?check_logged_in=1)
   - Video frames (RGB + IR)
   - Frame-wise fire/smoke binary
   - Best for Classification, segmentation
   - per-frame labels only; no pixel masks by
 
-- [The Wildfire dataset](https://www.kaggle.com/datasets/elmadafri/the-wildfire-dataset/data)
-  - Still images (RGB only)
-  - Binary classification: flame/no_flame
-  - 2,700 images
 - [Wildfire Satellite Images](https://www.kaggle.com/datasets/abdelghaniaaba/wildfire-prediction-dataset/data)
   - Satellite image patches
   - Binary classification: flame/no_flame
   - 42,850 images
+
+
+- [The Wildfire dataset](https://www.kaggle.com/datasets/elmadafri/the-wildfire-dataset/data)
+  - Still images (RGB only)
+  - Binary classification: flame/no_flame
+  - 2,700 images
 
 
 ### Repos
