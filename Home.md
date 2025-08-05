@@ -5,6 +5,10 @@
 - Satellite Integration (Scale to satellite imagery)
 - Integrate with meteorological data
 
+### Possible Research Questions
+- Can a model trained on UAV data generalize to satellite data for early-stage detection, and vice versa?
+- Can a model trained on UAV data (FireMan-UAV-RGBT, FLAME 2) generalize to satellite data for early-stage detection, and vice versa
+
 
 ### Fire recognition datasets
 - [Fire Man UAV Finland](https://zenodo.org/records/13732947)
@@ -39,4 +43,5 @@
 ### Repos
 - [Wildfire-Prediction-from-Satellite-Imagery](https://github.com/doguilmak/Wildfire-Prediction-from-Satellite-Imagery)
 - [Wildfire detection YOLO](https://github.com/AlimTleuliyev/wildfire-detection)
+- [FLAME2 code implementation](https://ieeexplore.ieee.org/document/9953997/algorithms?tabFilter=code#algorithms)
 
