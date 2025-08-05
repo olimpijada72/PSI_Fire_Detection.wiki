@@ -6,7 +6,7 @@
 - Integrate with meteorological data
 
 ### Possible Research Questions
-- Can a model trained on UAV data generalize to satellite data for early-stage detection, and vice versa?
+- How can multimodal fusion of RGB, thermal/IR, LiDAR, and multispectral imagery improve early fire detection, especially in visually complex environments
 - Can a model trained on UAV data (FireMan-UAV-RGBT, FLAME 2) generalize to satellite data for early-stage detection, and vice versa
 
 
