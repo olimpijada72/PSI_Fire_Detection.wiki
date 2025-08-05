@@ -69,4 +69,4 @@
 - Serbia does not have any early warning wildfire system
 - The return on such an investment would be very good
 - Research is lacking in terms of evaluting model generelazation on different geographies
-- Funds are needed for high performance model training, developing prototype product and collaborating with experts in the field of forestry, meteoralgy and on-the-ground firefighters
+- Funds are needed for high performance model training, developing prototype product and collaborating with experts in the field of forestry, meteoralgy, drone operators and on-the-ground firefighters
